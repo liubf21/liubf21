@@ -1,3 +1,7 @@
+<a href="https://github.com/liubf21/trifold">
+  <img src="./assets/trifold-banner-light.webp" alt="Trifold — Your agents, one graph." width="100%" />
+</a>
+
 ### Buffer Liu
 
 AI systems engineer building **agent orchestration** and **control planes** for long-horizon work.  
@@ -8,10 +12,6 @@ THU CS · ByteDance · Part-time trader.
 ### Featured
 
 #### [Trifold](https://github.com/liubf21/trifold) — *A bootloader for silicon life*
-
-<a href="https://github.com/liubf21/trifold">
-  <img src="./assets/trifold-banner-light.webp" alt="Trifold — Your agents, one graph." width="100%" />
-</a>
 
 Chat was built for humans taking turns. For AI agents tackling complex work, that single thread is the biggest bottleneck.
 
