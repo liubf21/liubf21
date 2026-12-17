@@ -9,6 +9,10 @@ THU CS · ByteDance · Part-time trader.
 
 #### [Trifold](https://github.com/liubf21/trifold) — *A bootloader for silicon life*
 
+<a href="https://github.com/liubf21/trifold">
+  <img src="./assets/trifold-banner-light.webp" alt="Trifold — Your agents, one graph." width="100%" />
+</a>
+
 Chat was built for humans taking turns. For AI agents tackling complex work, that single thread is the biggest bottleneck.
 
 Trifold orchestrates local sessions from **Claude Code, Codex, Antigravity, DeepSeek Harness, and Cursor Agent** on a single parallel, traceable task graph—with human-locked decisions and cross-session raw trace reads instead of lossy chat summaries.
@@ -16,10 +20,6 @@ Trifold orchestrates local sessions from **Claude Code, Codex, Antigravity, Deep
 ```bash
 npx trifold
 ```
-
-<a href="https://github.com/liubf21/trifold">
-  <img src="https://raw.githubusercontent.com/liubf21/trifold/main/docs/assets/trifold-demo-en.gif" alt="Trifold demo: parallel multi-agent task graph with cross-session trace inspection" width="760" />
-</a>
 
 [Repository](https://github.com/liubf21/trifold) · [Getting Started](https://github.com/liubf21/trifold/blob/main/docs/getting-started.md) · [npm](https://www.npmjs.com/package/trifold)
 
